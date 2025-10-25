@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Paper Trader",
+  "description": "A sophisticated paper trading application for Indian markets, featuring portfolio management, performance analytics, and AI-powered trade recommendations from Google's Gemini API.",
+  "requestFramePermissions": []
+}
